@@ -20,11 +20,13 @@ find_package(ament_cmake REQUIRED)
 
 include_directories(include)
 
+add_subdirectory(grid)
 add_subdirectory(gridfastslam)
 add_subdirectory(scanmatcher)
 add_subdirectory(sensor)
 add_subdirectory(utils)
 
+ament_export_libraries(grid)
 ament_export_libraries(gridfastslam)
 ament_export_libraries(scanmatcher)
 ament_export_libraries(sensor_base)
